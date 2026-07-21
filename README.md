@@ -44,9 +44,9 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME_HERE&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="Abi's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AndiAbi4925&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="Abi's GitHub Stats" />
   <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME_HERE&theme=radical&hide_border=true&background=0D1117" alt="Abi's GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AndiAbi4925&theme=radical&hide_border=true&background=0D1117" alt="Abi's GitHub Streak" />
 </div>
 
 ### 📫 Let's Connect!
