@@ -88,7 +88,13 @@ Pac-Man turns the past year's GitHub contribution calendar into an animated arca
 
 [View my repositories ↗](https://github.com/AndiAbi4925?tab=repositories) · [See contribution activity ↗](https://github.com/AndiAbi4925?tab=overview)
 
-<!-- Spotify Now Playing: add the authorized widget markdown here once the owner connects Spotify. Do not commit tokens or secrets. -->
+## Spotify Now Playing
+
+<div align="center">
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=andiabi492005&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false&mode=dark)](https://spotify-github-profile.kittinanx.com/api/view?uid=andiabi492005&redirect=true)
+
+</div>
 
 ---
 
