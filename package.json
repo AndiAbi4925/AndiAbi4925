@@ -1,0 +1,8 @@
+{
+  "name": "andiabi-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "generate": "node scripts/generate.mjs" },
+  "dependencies": { "pacman-contribution-graph": "5.5.2" }
+}

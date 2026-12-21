@@ -1,0 +1,71 @@
+name: Refresh profile arcade
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 0,12 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/refresh-profile.yml"
+      - "scripts/generate.mjs"
+      - "package.json"
+      - "package-lock.json"
+
+concurrency:
+  group: profile-arcade
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  generate:
+    name: Generate contribution art
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "24"
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Generate both themes and real GitHub stats
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_USERNAME: ${{ github.repository_owner }}
+        run: npm run generate
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: profile-images
+          path: assets/generated/*.svg
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    name: Publish profile images
+    needs: generate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: profile-images
+          path: assets/generated
+      - name: Update generated images only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated/*.svg
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: refresh contribution arcade and scoreboard"
+            git push origin HEAD:main
+          fi

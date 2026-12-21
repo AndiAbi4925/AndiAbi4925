@@ -1,56 +1,101 @@
+<!-- Profile artwork and generated data live in assets/. -->
 <div align="center">
-  
-  # Hi there, I'm Andi Muhammad Abigail (Abi) 👋
 
-  <!-- Interactive Typing SVG -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F7768E&center=true&vCenter=true&width=600&lines=Informatics+Engineering+Student;iOS+%26+Mobile+Developer;Creative+Designer+%26+Marketing;Data+Analysis+Enthusiast" alt="Typing SVG" />
-  </a>
+<img src="./assets/arcade-banner.svg" alt="Andi Abi — Design, Code, Create. Software development, AI and machine learning, product design." width="100%" />
 
-  <p align="center">
-    Bridging the gap between clean code, stunning Y2K-inspired design, and strategic marketing. 🚀
-  </p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-80E8D6?style=for-the-badge&logo=vercel&logoColor=101326)](https://andiabi-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-C1A7FF?style=for-the-badge&logo=linkedin&logoColor=101326)](https://www.linkedin.com/in/andimuhammadabigailprofile/)
+[![Instagram](https://img.shields.io/badge/Instagram-FFCA75?style=for-the-badge&logo=instagram&logoColor=101326)](https://www.instagram.com/andiabi4925_/)
+[![Email](https://img.shields.io/badge/Email-80E8D6?style=for-the-badge&logo=gmail&logoColor=101326)](mailto:andiabi492005@gmail.com)
 
-  ---
+![Profile views (counter requests)](https://komarev.com/ghpvc/?username=AndiAbi4925&label=PROFILE+VIEWS&style=flat-square&color=6366f1)
+
 </div>
 
-### ⚡ Quick Facts
-- 🎓 **Studying:** Informatics Engineering at Hasanuddin University.
-- 📱 **Tech Stack:** Passionate about Mobile/AR Development (Swift, Kotlin) and Data Analysis (Python).
-- 🎨 **Creative Edge:** Mixing tech with visual media as part of the Creative Media team for GDG on Campus.
-- 📈 **Marketing Mind:** Driving global campaigns and brand strategies as a Marketing Leader for AIESEC.
-- 🍳 **Entrepreneur:** Founder & CEO of Abi Kitchen, managing everything from product design to logistics.
+## Hello, I'm Abi!
 
-### 🛠️ Languages & Tools
+I'm an Informatics Engineering student at **Hasanuddin University**. I like working across software engineering, artificial intelligence, and product design — building things that feel intuitive, work reliably, and solve real problems.
 
-<p align="left">
-  <!-- Coding Languages -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <br>
-  <!-- Design & IDEs -->
-  <img src="https://img.shields.io/badge/Xcode-007ACC?style=for-the-badge&logo=Xcode&logoColor=white" alt="Xcode" />
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" alt="Android Studio" />
-  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
-</p>
+- **Engineering:** full-stack web development, mobile apps, and creative tools.
+- **AI / ML:** computer vision, applied machine learning, and agentic AI.
+- **Design:** UI/UX, interaction design, design systems, and visual storytelling.
+- **Community:** creative media at GDG on Campus and organizational branding at AIESEC.
 
-### 📊 GitHub Stats
+I'm currently exploring local-first software, on-device AI, and the intersection of design and code.
+
+## Currently building
+
+| Project | What it does |
+| :--- | :--- |
+| **[Dittoh](https://github.com/AndiAbi4925/Dittoh)** · [Live app](https://dittoh.vercel.app) | A local-first browser-based creative workspace for media, design, documents, and on-device AI tools. |
+| **[Nome. Desktop](https://github.com/AndiAbi4925/note-taking-app)** | An open-source desktop app for system-wide voice dictation and local Markdown memos. |
+| **[Portfolio](https://andiabi-portfolio.vercel.app/)** | My living collection of design, development, and community projects. |
+
+I'm also working on an undergraduate research project involving computer vision in cephalometric analysis.
+
+## My toolkit
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AndiAbi4925&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="Abi's GitHub Stats" />
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AndiAbi4925&theme=radical&hide_border=true&background=0D1117" alt="Abi's GitHub Streak" />
+
+**Development**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-101326?style=flat-square&logo=typescript&logoColor=80E8D6)
+![JavaScript](https://img.shields.io/badge/JavaScript-101326?style=flat-square&logo=javascript&logoColor=FFCA75)
+![React](https://img.shields.io/badge/React-101326?style=flat-square&logo=react&logoColor=80E8D6)
+![Next.js](https://img.shields.io/badge/Next.js-101326?style=flat-square&logo=nextdotjs&logoColor=F2F3FF)
+![Node.js](https://img.shields.io/badge/Node.js-101326?style=flat-square&logo=nodedotjs&logoColor=80E8D6)
+![Express](https://img.shields.io/badge/Express-101326?style=flat-square&logo=express&logoColor=F2F3FF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-101326?style=flat-square&logo=postgresql&logoColor=C1A7FF)
+![Prisma](https://img.shields.io/badge/Prisma-101326?style=flat-square&logo=prisma&logoColor=F2F3FF)
+
+**AI, mobile & fundamentals**
+
+![Python](https://img.shields.io/badge/Python-101326?style=flat-square&logo=python&logoColor=FFCA75)
+![PyTorch](https://img.shields.io/badge/PyTorch-101326?style=flat-square&logo=pytorch&logoColor=FFCA75)
+![OpenCV](https://img.shields.io/badge/OpenCV-101326?style=flat-square&logo=opencv&logoColor=80E8D6)
+![Swift](https://img.shields.io/badge/Swift-101326?style=flat-square&logo=swift&logoColor=FFCA75)
+![Kotlin](https://img.shields.io/badge/Kotlin-101326?style=flat-square&logo=kotlin&logoColor=C1A7FF)
+![Java](https://img.shields.io/badge/Java-101326?style=flat-square&logo=openjdk&logoColor=FFCA75)
+![C](https://img.shields.io/badge/C-101326?style=flat-square&logo=c&logoColor=80E8D6)
+
+**Design & creative**
+
+![Figma](https://img.shields.io/badge/Figma-101326?style=flat-square&logo=figma&logoColor=C1A7FF)
+![Canva](https://img.shields.io/badge/Canva-101326?style=flat-square&logo=canva&logoColor=80E8D6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-101326?style=flat-square&logo=tailwindcss&logoColor=80E8D6)
+![Git](https://img.shields.io/badge/Git-101326?style=flat-square&logo=git&logoColor=FFCA75)
+![Vercel](https://img.shields.io/badge/Vercel-101326?style=flat-square&logo=vercel&logoColor=F2F3FF)
+
 </div>
 
-### 📫 Let's Connect!
-<p align="left">
-  <a href="https://www.linkedin.com/in/andimuhammadabigailprofile/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:andiabi492005@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+## Contribution arcade
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/pacman-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/generated/pacman-light.svg">
+    <img alt="Animated Pac-Man contribution graph" src="./assets/generated/pacman-light.svg" width="100%">
+  </picture>
+</div>
+
+Pac-Man turns the past year's GitHub contribution calendar into an animated arcade. The graph is refreshed automatically by GitHub Actions.
+
+## GitHub scoreboard
+
+<div align="center">
+  <img src="./assets/generated/scoreboard.svg" width="100%" alt="GitHub statistics: contributions, streaks, public repositories, stars, weekly activity and unlocked milestones." />
+</div>
+
+[View my repositories ↗](https://github.com/AndiAbi4925?tab=repositories) · [See contribution activity ↗](https://github.com/AndiAbi4925?tab=overview)
+
+<!-- Spotify Now Playing: add the authorized widget markdown here once the owner connects Spotify. Do not commit tokens or secrets. -->
+
+---
+
+<div align="center">
+
+**Always learning. Always building.**
+
+[Explore my portfolio ↗](https://andiabi-portfolio.vercel.app/)
+
+</div>
